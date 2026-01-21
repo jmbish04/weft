@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "weft-dev",
+  "name": "weft",
   "main": "worker/index.ts",
   "compatibility_date": "2025-12-10",
   "workers_dev": true,
